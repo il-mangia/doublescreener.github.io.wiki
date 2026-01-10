@@ -1,5 +1,3 @@
-# DoubleScreener - Debug Sniffer Documentation
-
 ## 🐛 Debug Sniffer Tool
 The Debug Sniffer is a powerful monitoring tool that provides real-time insight into DoubleScreener's data storage and system status. It's essential for troubleshooting, development, and understanding how data flows between the Backend and Frontend. This is not a sniffer.. it only debug data that backend page saves. More info for beckend [**in this wiki**](https://github.com/il-mangia/doublescreener.github.io/wiki/👨‍💻Backend).
 
