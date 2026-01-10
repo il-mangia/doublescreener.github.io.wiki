@@ -1,5 +1,3 @@
-# DoubleScreener – Backend
-
 ## Overview
 The **Backend** is the **visual HTML editor** where you design your page.  
 It’s **drag & drop**, **CSS editable**.  
