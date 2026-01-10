@@ -103,26 +103,6 @@ This is where all elements are created and styled before sending to the front-en
    - Selected automatically
    - Property panel updates
 
-## 🔮 Feature Roadmap
-
-### Short-term (Next Release)
-- [ ] Multi-select and group operations
-- [ ] Copy/paste between sessions
-- [ ] Enhanced text editor with formatting
-- [ ] Basic animation controls
-
-### Medium-term (Next 3 Months)
-- [ ] Template library with categories
-- [ ] Advanced alignment tools
-- [ ] Responsive breakpoint editor
-- [ ] Component nesting and hierarchies
-
-### Long-term (Future Vision)
-- [ ] Real-time collaboration
-- [ ] Plugin system for custom components
-- [ ] AI-assisted design suggestions
-- [ ] Full project management system
-
 ---
 
 *DoubleScreener Backend - V1*
