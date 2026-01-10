@@ -23,9 +23,9 @@ You can create HTML pages by dragging elements, styling them, adding animations,
 ## Back-end Documentation
 
 ### File Structure
-/project
-├── back-end.html → visual editor (includes JS)
-├── back-end.css → styles for the editor
+/project <br>
+├── back-end.html → visual editor (includes JS)<br>
+├── back-end.css → styles for the editor<br>
 
 
 ### How it Works
@@ -40,3 +40,8 @@ You can create HTML pages by dragging elements, styling them, adding animations,
 - No editing tools, only final output  
 - Works on any browser locally  
 - Supports all elements created in back-end  
+
+---
+
+
+*DoubleScreener Backend - V1*
