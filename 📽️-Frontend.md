@@ -154,8 +154,8 @@ function setupControls() {
 }
 ```
 
-### 🎨 Display Modes
-## Normal Mode
+## 🎨 Display Modes
+### Normal Mode
 
     - Control Bar: Always visible
 
@@ -165,7 +165,7 @@ function setupControls() {
 
     - Development: Best for testing
 
-## Presentation Mode
+### Presentation Mode
 
     - Trigger: ?presentation URL parameter or Fullscreen button
 
@@ -177,7 +177,7 @@ function setupControls() {
 
     - Auto-start: Can auto-enter fullscreen
 
-## Empty State
+### Empty State
 ┌─────────────────────────────────────────────────┐<br>
 │                                                 │<br>
 │            🎨                                  │<br>
